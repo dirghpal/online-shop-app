@@ -1,0 +1,11 @@
+
+<resources>
+
+    <string name="app_name">online shop app</string>
+    <string name="title">Welcome to Digital-Store Gateway To the Latest Tech</string>
+    <string name="subtitle">Sign in to explore a wide range of cutting-edge digital. products Dont have an account yet? Register now and enjoy
+        a seamless and secure shopping experience</string>
+    <string name="start">lets Get Started</string>
+    <string name="signin">Already have an account?<font color="#005fee"></font> Sign in</string>
+
+</resources>
